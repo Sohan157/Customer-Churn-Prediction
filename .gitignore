@@ -1,0 +1,8 @@
+"__pycache__/" 
+"*.pyc" 
+"venv/" 
+"models/*.pkl" 
+".DS_Store" 
+"Thumbs.db" 
+"outputs/*.png" 
+"outputs/*.txt" 
